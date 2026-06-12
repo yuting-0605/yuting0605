@@ -1,0 +1,121 @@
+@charset "utf-8";
+
+/*視窗背景色設定*/
+body {
+  background: #fbf9cc url(img/bg.png) repeat-x;
+}
+
+/*連結顏色設定*/
+a {
+  color: #df4839;
+}
+
+a:hover {
+  color: #ff705b;
+  text-decoration: none;
+}
+
+/*頁首,導航,頁尾的共通設定*/
+header,
+nav,
+footer {
+  text-align: center;
+}
+
+/*頁面標題設定*/
+h1 {
+  width: 300px;
+  margin: 40px auto;
+  padding: 30px;
+  border: 5px solid #95dbbd;
+  background-color: #6fbb9a;
+  color: #fff;
+  font-size: 300%;
+  text-align: center;
+  line-height: 1;
+  border-radius: 50%;
+  text-shadow: 1px 1px 2px #307657;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  background-image: linear-gradient(to bottom, #6fbb9a, #4a9d79);
+  font-family: 'Limelight', cursive;
+}
+
+/*內容區塊邊框設定*/
+#contents {
+  width: 798px;
+  margin: 40px auto;
+  padding: 40px 80px;
+  border: 1px solid #f6bb9a;
+  background-color: #fff;
+}
+
+.entryTabile {
+  border: 1px solid orange;
+  width: 100%;
+  margin-bottom: 30px;
+  border-collapse: collapse;
+}
+
+.entryTable th,
+.entryTable td {
+  border: 1px solid rgb(255, 169, 56);
+  padding: 10px 20px;
+}
+
+.entryTable th {
+  width: 10em;
+  background-color: #faf1bd;
+  text-align: left;
+}
+
+.entryTable caption{
+  margin-bottom: 10px;
+}
+
+/*設定表單樣式*/
+.entryTable input[type="text"],
+.entryTable input[type="eamil"],
+.entryTable textarea{
+
+  width: 100%;
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid rgb(167, 165, 165);
+  box-sizing: border-box;
+}
+.entryTable input[type="text"]:focus,
+.entryTable input[type="eamil"]:focus,
+.entryTable textarea:focus{
+  background-color: #f0f87d;
+  border-left: 5px solid #fa7c97;
+  outline: none;
+
+}
+
+input,
+select,
+textarea,
+label{
+  cursor: pointer;
+}
+
+.entryBtn input{
+  text-align: center;
+}
+.entryBtn input{
+  width: 200px;
+  padding: 10px;
+  background-color: white;
+  border: 2px solid orange;
+  border-radius: 10px;
+  font-size: 1em;
+  margin: 0% 10px;
+}
+
+.entryBtn input[type="submit"]{
+  background-color: violet;
+  
+}
+.entryBtn input:hover{
+  opacity: 0.7;
+}
